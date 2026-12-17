@@ -1,0 +1,9 @@
+Hole greater than 2mm = REJECT for Export. Hole less than 2mm = 2nd Quality for Local Sale.
+Stain greater than 5mm = REJECT for Export. Stain less than 5mm = REPAIR by washing.
+Loose Thread = REPAIR by cutting and re-checking.
+Broken Pick / Missing Thread = REJECT for Export.
+Oil Stain = REJECT, cannot be removed.
+Color Shade Difference = REJECT for Export.
+No Defect Found = PASS for Export Quality.
+Multiple Defects in 1 meter = REJECT whole roll.
+Defect at edge of fabric = PASS after trimming edge.

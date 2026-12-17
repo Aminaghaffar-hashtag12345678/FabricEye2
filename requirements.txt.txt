@@ -1,0 +1,6 @@
+streamlit
+inference-sdk
+google-generativeai
+fpdf2
+pillow
+requests
