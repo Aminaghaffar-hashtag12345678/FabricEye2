@@ -11,7 +11,7 @@ MODEL_ID = "cloth-defect-detection/1"
 # =============================================
 
 genai.configure(api_key=GEMINI_API_KEY)
-gemini = genai.GenerativeModel("gemini-1.5-flash")
+gemini = genai.GenerativeModel("gemini-2.0-flash")
 
 st.title("FabricEye AI")
 st.write("Upload fabric photo. AI will check quality.")
